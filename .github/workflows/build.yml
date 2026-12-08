@@ -49,6 +49,7 @@ jobs:
           printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$ANDROID_KEYSTORE_PATH"
 
       - name: Build signed release
+        working-directory: test-drive-app
         run: |
           chmod +x gradlew
           ./gradlew assembleRelease \
@@ -62,19 +63,19 @@ jobs:
         run: |
           set -euo pipefail
           TOOLS=$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n 1)
-          "$TOOLS/apksigner" verify --verbose app/build/outputs/apk/release/app-release.apk
+          "$TOOLS/apksigner" verify --verbose test-drive-app/app/build/outputs/apk/release/app-release.apk
 
       - name: SHA-256 checksum
         run: |
-          cd app/build/outputs/apk/release
+          cd test-drive-app/app/build/outputs/apk/release
           sha256sum app-release.apk | tee app-release.apk.sha256
 
       - uses: actions/upload-artifact@v4
         with:
           name: test-drive-release-apk
           path: |
-            app/build/outputs/apk/release/app-release.apk
-            app/build/outputs/apk/release/app-release.apk.sha256
+            test-drive-app/app/build/outputs/apk/release/app-release.apk
+            test-drive-app/app/build/outputs/apk/release/app-release.apk.sha256
           if-no-files-found: error
 
       - name: Remove signing key
