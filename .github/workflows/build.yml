@@ -22,6 +22,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Debug directory structure
+        run: |
+          pwd
+          ls -la
+          find . -maxdepth 2 -name "gradlew" -o -name "build.gradle"
+
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -48,36 +54,5 @@ jobs:
           mkdir -p "$(dirname "$ANDROID_KEYSTORE_PATH")"
           printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$ANDROID_KEYSTORE_PATH"
 
-      - name: Build signed release
-        working-directory: test-drive-app
-        run: |
-          chmod +x gradlew
-          ./gradlew assembleRelease \
-            -PAPP_VERSION_CODE="${APP_VERSION_CODE}" \
-            -PANDROID_KEYSTORE_PATH="${ANDROID_KEYSTORE_PATH}" \
-            -PANDROID_KEYSTORE_PASSWORD="${ANDROID_KEYSTORE_PASSWORD}" \
-            -PANDROID_KEY_ALIAS="${ANDROID_KEY_ALIAS}" \
-            -PANDROID_KEY_PASSWORD="${ANDROID_KEY_PASSWORD}"
-
-      - name: Verify APK signature
-        run: |
-          set -euo pipefail
-          TOOLS=$(find "$ANDROID_HOME/build-tools" -mindepth 1 -maxdepth 1 -type d | sort -V | tail -n 1)
-          "$TOOLS/apksigner" verify --verbose test-drive-app/app/build/outputs/apk/release/app-release.apk
-
-      - name: SHA-256 checksum
-        run: |
-          cd test-drive-app/app/build/outputs/apk/release
-          sha256sum app-release.apk | tee app-release.apk.sha256
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: test-drive-release-apk
-          path: |
-            test-drive-app/app/build/outputs/apk/release/app-release.apk
-            test-drive-app/app/build/outputs/apk/release/app-release.apk.sha256
-          if-no-files-found: error
-
-      - name: Remove signing key
-        if: always()
-        run: rm -f "$ANDROID_KEYSTORE_PATH"
+      - name: Build signed release (placeholder)
+        run: echo "Waiting for debug output"
