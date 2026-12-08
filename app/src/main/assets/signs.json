@@ -1,0 +1,146 @@
+[
+  {
+    "question": "سوال ۱:📌کدام تابلو درباره حق تقدم عبور نمی‌باشد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۲\nتابلو شماره ۲ مربوط به حرکت مستقیم است و درباره حق تقدم عبور نمی‌باشد.",
+    "image": "signs/1.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soalat-tablohaye-ranandegi-1.webp"
+  },
+  {
+    "question": "سوال ۲:📌کدام تابلو به مفهوم پارکینگ مخصوص افراد معلول می‌باشد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۲\nتابلو شماره ۲ مربوط محل پارک خودرو برای افراد معلول است.",
+    "image": "signs/2.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/nemone-soalat-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۳:📌کدام تابلو ممنوعیت عبور وسایل نقلیه موتوری را اعلام می‌دارد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۳\nتابلو شماره ۳ مربوط به ممنوعیت عبور وسایل موتوری می باشد.",
+    "image": "signs/3.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/nemone-soalat-tablo-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۴:📌کدام تابلو بیانگر فقط عبور دوچرخه می‌باشد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۱\nمفهوم تابلوی عبور دوچرخه:\nاین تابلو نشان می‌دهد مسیر یا خط عبور اختصاصی دوچرخه است و دوچرخه‌سواران باید از این مسیر استفاده کنند.🚵‍♀️",
+    "image": "signs/4.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soalat-ayin-name-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۵:📌کدام تابلو، بیانگر تقاطع جاده راه‌آهن در ۱۰۰ متری می‌باشد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۲\nتابلو شماره ۲ مربوط به تقاطع جاده راه آهن در ۱۰۰ متری است.",
+    "image": "signs/5.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soalat-portekrar-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۶:📌کدام تابلو بیانگر آن است که عبور از دو سمت مجاز می‌باشد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۲\nمفهوم تابلوی حرکت مجاز از دو سمت:\nرانندگان می‌توانند برای عبور از مانع یا جزیره وسط، از\nسمت راست یا سمت چپ\nآن حرکت کنند.",
+    "image": "signs/6.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/tamrin-soalat-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۷:📌کدام تابلو بیانگر این است که فقط عبور راست مجاز می‌باشد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۲\nتابلو شماره ۲ بیانگر عبور مجاز از سمت راست است.",
+    "image": "signs/7.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/azmoon-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۸:📌کدام تابلو درباره توقف نمی‌باشد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۱\nتابلو شماره ۱ بیانگر پایان تمامی محدودیت ها است.",
+    "image": "signs/8.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soalat-tablohaye-ranandegi-ba-pasokh.webp"
+  },
+  {
+    "question": "سوال ۹:📌کدام تابلو بیانگر تقاطع جاده و راه‌آهن بدون راهبند در ۳۰۰ متری می‌باشد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۳\nتابلو شماره ۳ مربوط به تقاطع جاده و راه‌آهن بدون راهبند در ۳۰۰ متری است.",
+    "image": "signs/9.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soalat-asan-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۱۰:📌کدام تابلو بیانگر کاهش خطوط عبور می‌باشد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۳\nتابلو شماره ۳ بیانگر کاهش خطوط عبور جاده است.",
+    "image": "signs/10.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/yadgiri-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۱۱:📌کدام تابلو بیانگر سبقت ممنوع می‌باشد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۲\nتابلو شماره ۲ بیانگر سبقت ممنوع است.",
+    "image": "signs/11.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soalat-jadid-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۱۲:📌نام تابلو شماره ۴ چیست؟",
+    "answer": "✅ پاسخ صحیح: شروع جدا کننده\nتابلو شماره ۴ مربوط به شروع جدا کننده در راه است.",
+    "image": "signs/12.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soalat-azmoon-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۱۳:📌نام تابلو شماره ۳ چیست؟",
+    "answer": "✅ پاسخ صحیح: عبور دوچرخه ممنوع\nتابلو شماره ۳ مربوط به ممنوع بدون عبور دوچرخه است.",
+    "image": "signs/13.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/amoozesh-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۱۴:📌 کدام تصویر مربوط به تابلو «ورود ممنوع» است؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۳\nمفهوم تابلو شماره ۳ یعنی ورود ممنوع.",
+    "image": "signs/14.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soalat-tablohaye-ranandegi-ba-javab.webp"
+  },
+  {
+    "question": "سوال ۱۵:📌 کدام تصویر تابلو «رعایت حق تقدم» را نشان می‌دهد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۲\nمفهوم تابلو شماره ۲ یعنی رعایت حق تقدم.",
+    "image": "signs/15.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/test-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۱۶: 📌 کدام یک تابلو «پارک ممنوع» را نشان می‌دهد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۴\nمفهوم تابلو شماره ۴ یعنی پارک کردن ممنوع است.",
+    "image": "signs/16.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/yadgiri-tablohaye-ranandegi-govahiname.webp"
+  },
+  {
+    "question": "سوال ۱۷: 📌 کدام تصویر مربوط به تابلو «پایان محدوده سرعت» است؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۳\nمفهوم تابلو شماره ۳ یعنی پایان تمام محدودیت ها.",
+    "image": "signs/17.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soalat-tablohaye-aeen-name.webp"
+  },
+  {
+    "question": "سوال ۱۸: 📌 کدام تصویر تابلو «جاده باریک می‌شود» است؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۱\nمفهوم تابلو شماره ۱ یعنی جاده باریک می شود.",
+    "image": "signs/18.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soal-chahar-gozinei-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۱۹: 📌 کدام تصویر تابلو «عبور کودکان» را نشان می‌دهد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۳\nمفهوم تابلو شماره ۳ یعنی عبور کودکان.",
+    "image": "signs/19.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soalat-testi-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۲۰: 📌 کدام تصویر نشان می‌دهد راننده فقط باید سرعت خود را کاهش داده و در صورت لزوم به سایر وسایل نقلیه حق تقدم بدهد؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۴\nمفهوم تابلو شماره ۴ یعنی رعایت حق تقدم.",
+    "image": "signs/20.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/test-tashkhis-tablohaye-rahnamayi.webp"
+  },
+  {
+    "question": "سوال ۲۱: 📌 در کدام تصویر راننده موظف است وسیله نقلیه را به طور کامل متوقف کند؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۱\nمفهوم تابلو شماره ۱ یعنی ایست.",
+    "image": "signs/21.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soa-tasviri-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۲۲: 📌 کدام تصویر نشان‌دهنده ممنوعیت توقف حتی برای چند ثانیه است؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۲\nمفهوم تابلو شماره ۲ یعنی توقف مطلقا” ممنوع (پارک و ایستادن ممنوع).",
+    "image": "signs/22.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/azmoon-online-tablohaye-ranandegi.webp"
+  },
+  {
+    "question": "سوال ۲۳: 📌 کدام تصویر نشان می‌دهد سبقت گرفتن از سایر وسایل نقلیه مجاز نیست؟",
+    "answer": "✅ پاسخ صحیح: تابلو شماره ۲\nمفهوم تابلو شماره ۲ یعنی سبقت ممنوع.",
+    "image": "signs/23.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/06/soalat-tablohaye-rahnamayi-baraye-aeen-name.webp"
+  },
+  {
+    "question": "سوال ۲۴: 📌 کدام تصویر نشان می‌دهد راننده باید قبل از ادامه مسیر، خودرو را کاملاً متوقف کند؟",
+    "answer": "✅ پاسخ صحیح: تصویر ۳: ایست ✅\nمفهوم تابلوی ایست:\nراننده باید\nپیش از ورود به تقاطع یا محل مشخص‌شده، خودرو را کاملاً متوقف کرده و پس از اطمینان از ایمن بودن مسیر، حرکت کند.",
+    "image": "signs/24.webp",
+    "sourceImage": "https://test-drive.ir/wp-content/uploads/2026/07/tablohaye-akhtari-entezami-va-ekhbari.webp"
+  }
+]
