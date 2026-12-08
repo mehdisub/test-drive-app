@@ -1,0 +1,4 @@
+Build triggered on: 2026-12-08
+GitHub Actions: Automated Release APK Build
+Keystore: test-drive-release.jks
+Status: Ready for production release
